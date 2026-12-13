@@ -2192,3 +2192,9 @@ textarea {
   -webkit-mask-composite: xor;
   mask-composite: exclude;
 }
+.profile-placeholder img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
